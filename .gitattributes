@@ -1,0 +1,21 @@
+# Normalize text files to LF in the repo
+* text=auto eol=lf
+
+# Keep Windows command scripts with CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Treat common binary assets as binary to avoid diff/merge issues
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.mp4 binary
+*.mov binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
