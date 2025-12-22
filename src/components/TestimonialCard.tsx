@@ -10,7 +10,9 @@ export default function TestimonialCard({ quote, name, context, className }: Tes
     <div
       className={`flex h-full flex-col rounded-2xl border border-gray/60 bg-white/90 p-5 shadow-md shadow-black/5 ${className ?? ""}`}
     >
-      <p className="text-sm leading-6 text-charcoal/85">"{quote}"</p>
+      <p className="text-sm leading-6 text-charcoal/85">
+        &ldquo;{quote}&rdquo;
+      </p>
       <div className="mt-4 text-xs font-semibold uppercase tracking-[0.2em] text-navy">
         {name}
       </div>

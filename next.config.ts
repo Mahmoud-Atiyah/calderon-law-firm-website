@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
 
+import "./scripts/node-patches";
+
 const nextConfig: NextConfig = {
   experimental: {
     // Use worker threads instead of separate Node processes to satisfy sandbox restrictions.

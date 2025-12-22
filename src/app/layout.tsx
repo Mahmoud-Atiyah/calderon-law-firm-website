@@ -1,22 +1,9 @@
 import "./globals.css";
-import { Cinzel, Inter } from "next/font/google";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-
-const inter = Inter({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-body",
-});
-
-const cinzel = Cinzel({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-heading",
-});
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -59,9 +46,18 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Inter:wght@100..900&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body
         suppressHydrationWarning
-        className={`${inter.variable} ${cinzel.variable} bg-parchment text-charcoal antialiased font-sans`}
+        className="bg-parchment text-charcoal antialiased font-sans"
       >
         <div className="relative isolate">
           <div className="pointer-events-none absolute inset-x-0 top-[-14rem] -z-10 h-[30rem] bg-[radial-gradient(circle_at_20%_20%,rgba(10,24,51,0.08),transparent_42%),radial-gradient(circle_at_80%_0%,rgba(181,148,84,0.12),transparent_35%)]" />
